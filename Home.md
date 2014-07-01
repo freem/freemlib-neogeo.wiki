@@ -5,3 +5,15 @@ Writing the documentation multiple times is something I'd like to avoid, so you 
 Examples
 --------
 When I stop being lazy, I'll document them here too. Until then, check [Examples.txt](https://raw.githubusercontent.com/freem/freemlib-neogeo/master/examples/Examples.txt).
+
+* **00_skeleton** &ndash; Skeleton project for Neo-Geo development
+* **01_helloFix** &ndash; "Hello World" using the Fix Layer
+* **02_helloSpr** &ndash; "Hello World" using the Sprite Layer
+* **03_paletteBasics** &ndash; Neo-Geo Palette Basics
+
+Not currently started yet:
+* 04_inputBasics &ndash; Neo-Geo input (joysticks) basics
+* 05_fixFuncs &ndash; freemlib for Neo-Geo Fix Layer functionality
+* 06_bgBasics &ndash; Neo-Geo background basics
+* 07_animBasics &ndash; Animation basics
+* 08_collision &ndash; Collision
