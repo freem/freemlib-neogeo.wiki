@@ -11,8 +11,10 @@ When I stop being lazy, I'll document them here too. Until then, check [Examples
 * **02_helloSpr** &ndash; "Hello World" using the Sprite Layer
 * **03_paletteBasics** &ndash; Neo-Geo Palette Basics
 
-Not currently started yet:
-* 04_inputBasics &ndash; Neo-Geo input (joysticks) basics
+###Works in Progress###
+* **04_inputBasics** &ndash; Neo-Geo input (joysticks) basics
+
+###Not currently started###
 * 05_fixFuncs &ndash; freemlib for Neo-Geo Fix Layer functionality
 * 06_bgBasics &ndash; Neo-Geo background basics
 * 07_animBasics &ndash; Animation basics
