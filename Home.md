@@ -6,13 +6,12 @@ Examples
 --------
 The best place for seeing a quick overview of the included examples is [Examples.txt](https://raw.githubusercontent.com/freem/freemlib-neogeo/master/examples/Examples.txt).
 
-###Working/Complete Examples###
+###Working Examples###
+Some of these may not be fully complete, but anything in this section should be working.
 * **00_skeleton** &ndash; Skeleton project for Neo-Geo development
 * **01_helloFix** &ndash; "Hello World" using the Fix Layer
 * **02_helloSpr** &ndash; "Hello World" using the Sprite Layer
 * **03_paletteBasics** &ndash; Neo-Geo Palette Basics
-
-###Works in Progress###
 * **04_inputBasics** &ndash; Neo-Geo input (joysticks) basics
 
 ###Not currently started###
